@@ -17,3 +17,10 @@
 
     Solution: [Student Result](/02_conditionals/student_result.c)
 
+1. Calculate income tax paid by an employee to the government according to the following tax slabs <br/>
+    Upto 2.5 L --> 0% <br/>
+    2.5 L to 5.0 L --> 5% <br/>
+    5.0 L to 10.0 L --> 20% <br/>
+    Above 10.0 L --> 30% <br/>
+
+    Solution: [Progressive Taxation](/02_conditionals/tax_on_income.c)
