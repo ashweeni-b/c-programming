@@ -28,3 +28,7 @@
 1. Check whether a year is a leap year or not <br/>
 
     [Leap Year](/02_conditionals/leap_year.c) <br/>
+
+1. Check whether character is lowercase, uppercase, digit or special character <br/>
+
+    [Character Check](/02_conditionals/character_check.c) <br/>
