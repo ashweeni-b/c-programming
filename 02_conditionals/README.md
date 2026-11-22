@@ -10,3 +10,10 @@
     
     Solution: [Grade of Students](/02_conditionals/grade_of_students.c) <br/>
 
+1. Generate result of students on the following conditions <br/>
+    Number of subjects - 3 <br/>
+    Pass --> 40% total marks and 33% in each subject <br/>
+    Fail --> Otherwise <br/>
+
+    Solution: [Student Result](/02_conditionals/student_result.c)
+
