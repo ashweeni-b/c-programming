@@ -32,3 +32,7 @@
 1. Check whether character is lowercase, uppercase, digit or special character <br/>
 
     [Character Check](/02_conditionals/character_check.c) <br/>
+
+1. Find the greatest of the four numbers <br/>
+
+    [Greatest of four numbers](/02_conditionals/greatest_of_four_numbers.c) <br/>
