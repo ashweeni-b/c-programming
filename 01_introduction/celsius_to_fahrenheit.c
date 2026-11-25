@@ -10,7 +10,7 @@ int main() {
 
     float fahrenheit = 9.0 / 5 * celsius + 32.0;
 
-    printf("%.2f in Fahrenheit is %.4f", celsius, fahrenheit);
+    printf("%.2f in Celsius is %.4f in Fahrenheit", celsius, fahrenheit);
 
     return 0;
 }

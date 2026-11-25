@@ -1,6 +1,6 @@
 ### C Programming Playground
 
-A collection of problems solved while learning and practicingC programming language.
+A collection of problems solved while learning and practicing C programming language.
 
 ### Topics
 
