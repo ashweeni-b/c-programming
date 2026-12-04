@@ -6,7 +6,7 @@ A collection of problems solved while learning and practicing C programming lang
 
 - Introduction and Basics of C
 - Conditional Statements
-
+- Loop Control Statements
 
 ### How to Run
 
